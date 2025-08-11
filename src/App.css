@@ -1,0 +1,9 @@
+.shiki {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  background: #2e3440;
+  color: #d8dee9;
+  padding: 1rem;
+  border-radius: 8px;
+}
